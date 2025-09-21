@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Counter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/cursed-timer-ulil" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="section">
+        <!-- home team scorecard -->
+        <div class="card">
+            <h1 class="home">Home</h1>
+            <div class="scorecard">
+                <p id="homeScore">0</p>
+            </div>
+            <div class="scoreBtnSec">
+                <button class="scoreBtn" onclick="addHome(1)">+1</button>
+                <button class="scoreBtn" onclick="addHome(2)">+2</button>
+                <button class="scoreBtn" onclick="addHome(3)">+3</button>
+            </div>
+        </div>
+        <!-- guest team scorecard -->
+        <div class="card">
+            <h1 class="home">Guest</h1>
+            <div class="scorecard">
+                <p id="guestScore">0</p>
+            </div>
+            <div class="scoreBtnSec">
+                <button class="scoreBtn" onclick="addGuest(1)">+1</button>
+                <button class="scoreBtn" onclick="addGuest(2)">+2</button>
+                <button class="scoreBtn" onclick="addGuest(3)">+3</button>
+            </div>
+        </div>
+        <button class="scoreBtn" id="reset" onclick="reset()">Reset</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
